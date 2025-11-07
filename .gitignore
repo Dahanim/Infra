@@ -1,0 +1,8 @@
+# Service's Data
+*/data/
+*/config/
+*/auth/
+
+# Env files
+.env
+.env.local
